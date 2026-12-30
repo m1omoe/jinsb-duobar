@@ -1,17 +1,17 @@
 {
- "name": "Mr-P0tat00's Repo",
- "description": "Custom tweaks for iPhone 16",
+ "name": "DuoBar for iPhone 15 Pro Max",
+ "description": "DuoBar (jinsb) tuned for iPhone 15 Pro Max (iPhone16,2) on iOS 27.0.1. Fork of Mr-P0tat00/jinsb-duobar.",
  "packages": [
   {
    "id": "com.34306.duobar",
    "name": "DuoBar",
-   "version": "2.0-beta.1",
+   "version": "2.0-beta.2",
    "author": "34306",
-   "description": "iPhone Duo 3-in-1 circular battery, Wi-Fi, cellular, and airplane mode indicator.",
+   "description": "iPhone Duo 3-in-1 circular battery, Wi-Fi, cellular, and airplane mode indicator. Tuned for iPhone 15 Pro Max (iPhone16,2) on iOS 27.0.1.",
    "section": "Status Bar",
    "only": "bar",
-   "file": "packages/com.34306.duobar-2.0-beta.1.json",
-   "sha256": "36db4607b74024794f3f0c89e3802c28971020fb76d8683914da83ad934e1e10"
+   "file": "packages/com.34306.duobar-2.0-beta.2.json",
+   "sha256": "fa07c397b79ce0a697ce04c867301efd27aa315b83c8f0442ef96538377d387e"
   }
  ],
  "icon": "icon.png"
